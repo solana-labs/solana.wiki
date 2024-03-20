@@ -1,1 +1,2 @@
-Welcome to the solana wiki!
+This wiki has moved to the Agave Repo:
+https://github.com/anza-xyz/agave/wiki
